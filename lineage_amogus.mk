@@ -72,7 +72,7 @@ PRODUCT_ENABLE_UFFD_GC := true
 PLATFORM_PROVIDES_LIBHIDL := true
 
 # GApps (MindTheGapps)
-WITH_GAPPS ?= true
+WITH_GAPPS ?= false
 ifeq ($(WITH_GAPPS),true)
 $(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
 endif

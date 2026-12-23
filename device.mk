@@ -52,7 +52,7 @@ PRODUCT_PACKAGES += \
     libgui_vendor
 
 # Device Characteristics
-DEVICE_CHARACTERISTICS += fm erofs
+DEVICE_CHARACTERISTICS += fm
 
 # Device Folders
 PRODUCT_PACKAGES += \
