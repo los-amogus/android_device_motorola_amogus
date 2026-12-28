@@ -30,10 +30,8 @@ TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a53
 # Kernel
 TARGET_KERNEL_IMAGE_NAME := Image.gz-dtb
 TARGET_KERNEL_CLANG_VERSION := r563880c
-TARGET_KERNEL_LLVM_BINUTILS := false
-TARGET_KERNEL_NO_GCC := false
 TARGET_KERNEL_CONFIG := vendor/amogus_defconfig
-TARGET_KERNEL_SOURCE := kernel/motorola/msm-4.14
+TARGET_KERNEL_SOURCE := kernel/motorola/msm-4.19
 BOARD_KERNEL_CMDLINE += \
     androidboot.boot_devices=soc/4744000.sdhci \
     androidboot.usbcontroller=4e00000.dwc3
@@ -76,12 +74,10 @@ TARGET_BOOTANIMATION_HALF_RES := true
 # Recovery
 RECOVERY_KERNEL_MODULES += \
     focaltech_0flash_mmi.ko \
-    nova_0flash_mmi.ko \
-    qpnp-smbcharger-mmi.ko
+    nova_0flash_mmi.ko
 BOARD_RECOVERY_RAMDISK_KERNEL_MODULES_LOAD += \
     focaltech_0flash_mmi.ko \
-    nova_0flash_mmi.ko \
-    qpnp-smbcharger-mmi.ko
+    nova_0flash_mmi.ko
 
 # Vendor kernel modules loaded during early-init
 BOARD_VENDOR_KERNEL_MODULES_LOAD := \
@@ -89,7 +85,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     aw8695.ko \
     focaltech_0flash_mmi.ko \
     nova_0flash_mmi.ko \
-    qpnp-smbcharger-mmi.ko \
     stmvl53l1.ko \
     sx933x_sar.ko
 
