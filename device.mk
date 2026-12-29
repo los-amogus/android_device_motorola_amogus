@@ -116,6 +116,7 @@ PRODUCT_PACKAGES += \
 # Platform
 TRINKET := trinket
 TARGET_BOARD_PLATFORM := $(TRINKET)
+# Keep 4.14 to select the QCOM sm8150 / display-4.14 HAL stack matching trinket blobs
 TARGET_KERNEL_VERSION := 4.14
 PRODUCT_PLATFORM_MOT := true
 PRODUCT_USES_QCOM_HARDWARE := true
