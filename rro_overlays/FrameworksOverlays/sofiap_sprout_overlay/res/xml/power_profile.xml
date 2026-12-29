@@ -26,8 +26,6 @@
         <value>4</value>
     </array>
     <array name="cpu.core_speeds.cluster0">
-        <value>300000</value>
-        <value>614400</value>
         <value>864000</value>
         <value>1017600</value>
         <value>1305600</value>
@@ -36,7 +34,6 @@
         <value>1804800</value>
     </array>
     <array name="cpu.core_speeds.cluster1">
-        <value>300000</value>
         <value>652800</value>
         <value>902400</value>
         <value>1056000</value>
@@ -46,8 +43,6 @@
         <value>2016000</value>
     </array>
     <array name="cpu.core_power.cluster0">
-        <value>0.8</value>
-        <value>3.7</value>
         <value>6.9</value>
         <value>9.8</value>
         <value>17.8</value>
@@ -56,7 +51,6 @@
         <value>52.6</value>
     </array>
     <array name="cpu.core_power.cluster1">
-        <value>1.1</value>
         <value>11.4</value>
         <value>53.8</value>
         <value>66.4</value>
