@@ -54,7 +54,7 @@ on property:vendor.post_boot.parsed=1
 
     # Memory / ZRAM tuning with PSI LMKD
     write /sys/module/process_reclaim/parameters/enable_process_reclaim 0
-    write /proc/sys/vm/swappiness 180
+    write /proc/sys/vm/swappiness 100
     write /proc/sys/vm/vfs_cache_pressure 50
 
 on property:vendor.dcvs.prop=1
