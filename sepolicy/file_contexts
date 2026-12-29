@@ -77,10 +77,6 @@
 /(vendor|system/vendor)/lib(64)?/hw/gralloc\.trinket\.so               u:object_r:same_process_hal_file:s0
 /(vendor|system/vendor)/lib(64)?/hw/vulkan\.trinket\.so                u:object_r:same_process_hal_file:s0
 
-# Sysfs
-/sys/devices/platform/soc/4744000\.sdhci/mmc_host/mmc0/mmc0:0001/block/mmcblk0/queue/read_ahead_kb u:object_r:vendor_sysfs_mmc_host:s0
-/sys/devices/platform/soc/5e00000\.qcom,mdss_mdp/backlight(/.*)?       u:object_r:vendor_sysfs_graphics:s0
-
 # Camera
 /vendor/etc/camera(/.*)?                                               u:object_r:vendor_camera_etc_file:s0
 /dev/laser                                                             u:object_r:vendor_laser_device:s0
