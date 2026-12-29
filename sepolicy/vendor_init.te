@@ -1,1 +1,2 @@
+allow vendor_init self:perf_event { open cpu };
 set_prop(vendor_init, vendor_camera_prop)
