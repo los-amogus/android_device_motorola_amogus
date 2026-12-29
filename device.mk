@@ -129,6 +129,7 @@ PRODUCT_COPY_FILES += \
     $(PLATFORM_COMMON_PATH)/props/build_rav.prop:$(TARGET_COPY_OUT_VENDOR)/build_rav.prop \
     $(PLATFORM_COMMON_PATH)/props/build_sofia.prop:$(TARGET_COPY_OUT_VENDOR)/build_sofia.prop \
     $(PLATFORM_COMMON_PATH)/props/build_sofiap.prop:$(TARGET_COPY_OUT_VENDOR)/build_sofiap.prop \
+    $(PLATFORM_COMMON_PATH)/props/build_sofiap_sprout.prop:$(TARGET_COPY_OUT_VENDOR)/build_sofiap_sprout.prop \
     $(PLATFORM_COMMON_PATH)/props/build_sofiar.prop:$(TARGET_COPY_OUT_VENDOR)/build_sofiar.prop
 
 TARGET_VENDOR_PROP += $(PLATFORM_COMMON_PATH)/props/vendor.prop

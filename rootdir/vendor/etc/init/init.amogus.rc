@@ -72,6 +72,9 @@ on property:ro.boot.device=sofia
 on property:ro.boot.device=sofiap
     mount none /vendor/etc/sensors/config-sofia /vendor/etc/sensors/config bind
 
+on property:ro.boot.device=sofiap_sprout
+    mount none /vendor/etc/sensors/config-sofia /vendor/etc/sensors/config bind
+
 on property:ro.boot.device=sofiar
     mount none /vendor/etc/camera/dual_golden_sofiar.bin /vendor/etc/camera/dual_golden.bin bind
     mount none /vendor/etc/sensors/config-sofia /vendor/etc/sensors/config bind
