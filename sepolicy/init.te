@@ -1,2 +1,5 @@
 allow init vendor_camera_etc_file:file mounton;
 allow init vendor_sensor_etc_file:{ dir file } mounton;
+
+allow init sysfs_devices_block:dir r_dir_perms;
+allow init sysfs_devices_block:file r_file_perms;

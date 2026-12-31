@@ -1,0 +1,1 @@
+dontaudit installd { bt_firmware_file firmware_file vendor_fsg_file }:filesystem quotaget;
