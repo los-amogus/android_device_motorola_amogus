@@ -13,7 +13,7 @@
 # limitations under the License.
 
 # Device path
-PLATFORM_COMMON_PATH := device/motorola/amogus
+PLATFORM_COMMON_PATH := device/motorola/nicobar
 
 # A/B support
 AB_OTA_UPDATER := true
@@ -56,7 +56,7 @@ DEVICE_CHARACTERISTICS += fm
 
 # Device Folders
 PRODUCT_PACKAGES += \
-    amogus_folders
+    nicobar_folders
 
 # Dynamic Partitions
 TARGET_USES_DYNAMIC_PARTITIONS ?= true
@@ -79,10 +79,10 @@ PRODUCT_MODEL := moto g(8) family
 
 # Overlays
 PRODUCT_PACKAGES += \
-    amogusApertureOverlay \
-    amogusFrameworksOverlay \
-    amogusLineageSDKOverlay \
-    amogusSettingsOverlay \
+    nicobarApertureOverlay \
+    nicobarFrameworksOverlay \
+    nicobarLineageSDKOverlay \
+    nicobarSettingsOverlay \
     ravFrameworksOverlay \
     ravSystemUIOverlay \
     sofiaFrameworksOverlay \
@@ -170,4 +170,4 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, device/motorola/common/common.mk)
 
 # Include board vendor blobs
-$(call inherit-product-if-exists, vendor/motorola/amogus/amogus-vendor.mk)
+$(call inherit-product-if-exists, vendor/motorola/nicobar/nicobar-vendor.mk)

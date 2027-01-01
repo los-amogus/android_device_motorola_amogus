@@ -13,9 +13,9 @@
 # limitations under the License.
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_amogus.mk
+    $(LOCAL_DIR)/lineage_nicobar.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_amogus-userdebug \
-    lineage_amogus-user \
-    lineage_amogus-eng
+    lineage_nicobar-userdebug \
+    lineage_nicobar-user \
+    lineage_nicobar-eng

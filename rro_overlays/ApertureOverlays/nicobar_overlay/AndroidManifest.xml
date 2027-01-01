@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.lineageos.aperture.amogus">
+    package="org.lineageos.aperture.nicobar">
 
     <application android:hasCode="false" />
 

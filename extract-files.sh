@@ -18,7 +18,7 @@
 
 set -e
 
-DEVICE=amogus
+DEVICE=nicobar
 VENDOR=motorola
 
 # Load extract utilities and do some sanity checks.

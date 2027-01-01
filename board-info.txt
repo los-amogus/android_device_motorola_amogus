@@ -1,1 +1,1 @@
-require board=trinket|amogus|rav|sofiar|sofia|sofiap|sofiap_sprout
+require board=trinket|nicobar|rav|sofiar|sofia|sofiap|sofiap_sprout

@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-DEVICE_PATH := device/motorola/amogus
+DEVICE_PATH := device/motorola/nicobar
 
 # AVB
 BOARD_AVB_ENABLE := true
@@ -30,7 +30,7 @@ TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a53
 # Kernel
 TARGET_KERNEL_IMAGE_NAME := Image.gz-dtb
 TARGET_KERNEL_CLANG_VERSION := r563880c
-TARGET_KERNEL_CONFIG := vendor/amogus_defconfig
+TARGET_KERNEL_CONFIG := vendor/nicobar_defconfig
 TARGET_KERNEL_SOURCE := kernel/motorola/msm-4.19
 BOARD_KERNEL_CMDLINE += \
     androidboot.boot_devices=soc/4744000.sdhci \

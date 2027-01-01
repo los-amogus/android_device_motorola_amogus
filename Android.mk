@@ -1,4 +1,4 @@
-ifeq ($(TARGET_DEVICE),amogus)
+ifeq ($(TARGET_DEVICE),nicobar)
 
 LOCAL_PATH := $(call my-dir)
 
@@ -21,7 +21,7 @@ $(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr: $(GENERATED_KERNEL_INCLUDES_DIR)/.du
 endif
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := amogus_folders
+LOCAL_MODULE := nicobar_folders
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)
 
 LOCAL_POST_INSTALL_CMD := mkdir -p \
