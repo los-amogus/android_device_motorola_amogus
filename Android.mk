@@ -13,7 +13,7 @@ $(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr: $(wildcard $(PRODUCT_VENDOR_KERNEL_H
 	cp -a $(PRODUCT_VENDOR_KERNEL_HEADERS)/. $@/include
 else
 GENERATED_KERNEL_INCLUDES_DIR := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen
-$(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr: $(GENERATED_KERNEL_INCLUDES_DIR)/.dummy_dep
+$(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr: $(GENERATED_KERNEL_INCLUDES_DIR)/generated.headers_hash
 	mkdir -p $@/techpack/audio
 	ln -sfn $(abspath $(GENERATED_KERNEL_INCLUDES_DIR)/usr/include) $@/include
 	ln -sfn $(abspath $(GENERATED_KERNEL_INCLUDES_DIR)/usr/audio/include/uapi) $@/techpack/audio/include
