@@ -14,16 +14,16 @@
 
 # Rav
 PRODUCT_COPY_FILES += \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin:recovery/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin:recovery/root/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin:recovery/root/vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/inxr_Himax_firmware.bin:recovery/root/vendor/firmware/inxr_Himax_firmware.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/inx_Himax_firmware.bin:recovery/root/vendor/firmware/inx_Himax_firmware.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/tm_novatek_ts_fw.bin:recovery/root/vendor/firmware/tm_novatek_ts_fw.bin
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin:recovery/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin:recovery/root/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin:recovery/root/vendor/firmware/focaltech-dj-ft8009-0b-0000-rav.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/inxr_Himax_firmware.bin:recovery/root/vendor/firmware/inxr_Himax_firmware.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/inx_Himax_firmware.bin:recovery/root/vendor/firmware/inx_Himax_firmware.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/tm_novatek_ts_fw.bin:recovery/root/vendor/firmware/tm_novatek_ts_fw.bin
 
 # Sofia
 PRODUCT_COPY_FILES += \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-auo-ft8756-0b-01-sofiap.bin:recovery/root/vendor/firmware/focaltech-auo-ft8756-0b-01-sofiap.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-ft8756-0e-01-sofiar.bin:recovery/root/vendor/firmware/focaltech-ft8756-0e-01-sofiar.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-tianma-ft8756-0c-01-sofia.bin:recovery/root/vendor/firmware/focaltech-tianma-ft8756-0c-01-sofia.bin \
-     vendor/motorola/amogus/proprietary/vendor/firmware/focaltech-tianma-ft8756-11-01-sofiap.bin:recovery/root/vendor/firmware/focaltech-tianma-ft8756-11-01-sofiap.bin
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-auo-ft8756-0b-01-sofiap.bin:recovery/root/vendor/firmware/focaltech-auo-ft8756-0b-01-sofiap.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-ft8756-0e-01-sofiar.bin:recovery/root/vendor/firmware/focaltech-ft8756-0e-01-sofiar.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-tianma-ft8756-0c-01-sofia.bin:recovery/root/vendor/firmware/focaltech-tianma-ft8756-0c-01-sofia.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-tianma-ft8756-11-01-sofiap.bin:recovery/root/vendor/firmware/focaltech-tianma-ft8756-11-01-sofiap.bin

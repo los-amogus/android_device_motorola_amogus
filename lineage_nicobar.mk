@@ -17,7 +17,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 
 # Inherit device makefile
-$(call inherit-product, device/motorola/amogus/device.mk)
+$(call inherit-product, device/motorola/nicobar/device.mk)
 
 # Disable LineageOS EPPE because AOSPA qcom_common / sm8150 declare multi-SoC packages
 TARGET_DISABLE_EPPE := true
@@ -57,11 +57,11 @@ PRODUCT_SOURCE_ROOT_DIRS += \
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifiers
-DEVICE := amogus
+DEVICE := nicobar
 PRODUCT_BRAND := motorola
-PRODUCT_DEVICE := amogus
+PRODUCT_DEVICE := nicobar
 PRODUCT_MANUFACTURER := motorola
-PRODUCT_NAME := lineage_amogus
+PRODUCT_NAME := lineage_nicobar
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 

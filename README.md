@@ -1,4 +1,4 @@
-Moto G(8) Family (`amogus`)
+Moto G(8) Family (`nicobar`)
 ===========================
 
 ## Copyrights
@@ -8,7 +8,7 @@ Copyright (C) 2019 Sony Mobile Communications
 
 ## Device Tree
 
-Unified LineageOS 24 device configuration (`lineage_amogus`) for Motorola **SM6125 (`trinket`)** devices.
+Unified LineageOS 24 device configuration (`lineage_nicobar`) for Motorola **SM6125 (`trinket`)** devices.
 
 ### Supported Devices
 
