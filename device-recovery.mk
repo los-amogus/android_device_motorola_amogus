@@ -23,6 +23,8 @@ PRODUCT_COPY_FILES += \
 
 # Sofia
 PRODUCT_COPY_FILES += \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/auo_novatek_ts_fw.bin:recovery/root/vendor/firmware/auo_novatek_ts_fw.bin \
+     vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-auo-ft8756-08-01-sofia.bin:recovery/root/vendor/firmware/focaltech-auo-ft8756-08-01-sofia.bin \
      vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-auo-ft8756-0b-01-sofiap.bin:recovery/root/vendor/firmware/focaltech-auo-ft8756-0b-01-sofiap.bin \
      vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-ft8756-0e-01-sofiar.bin:recovery/root/vendor/firmware/focaltech-ft8756-0e-01-sofiar.bin \
      vendor/motorola/nicobar/proprietary/vendor/firmware/focaltech-tianma-ft8756-0c-01-sofia.bin:recovery/root/vendor/firmware/focaltech-tianma-ft8756-0c-01-sofia.bin \
